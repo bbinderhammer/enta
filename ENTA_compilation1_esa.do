@@ -864,9 +864,12 @@ use ENTA_output_data/ENTA_priv_wide, clear
 * Only published indicators are reshaped.
 * [INACTIVE] not reshaped: the helper totals YD0, BSP (internal check),
 * BSPPEN, SCX, SCP and the ESA YDC (= SC; the NTA YDC is built in
-* compilation2); the LFS series EMPL, EMPLFTACT, WHRUSU, WHRACT and the
-* EU-SILC series WHRUSUsilc, EMPLFTsilc - all stay in ENTA_priv_wide.
-* local inc "Y YE YM YEM YA YO YP EHI YD YD0 YD1 YD2 YD3" // EMPL EMPLFT
+* compilation2).
+* [INACTIVE] not reshaped: the employment indicators from the LFS and EU-SILC
+* (employment status, working hours, full-time equivalents). The terms of
+* use of the microdata do not allow publishing them by age. They stay in
+* ENTA_priv_wide, which is not published.
+* local inc "Y YE YM YEM YA YO YP EHI YD YD0 YD1 YD2 YD3"
 * local ben "BS BSP BSU BSX BSPPEN BSPEN BSFAM TPSOCfc BPSOCfc BP BPB BPPEN BPW TPW"
 * local use "CH SH CHE CHH CHR CHX CG CGE CGH CGX SCX SCP"
 * local corp "YC TC BPBC BPPC YDC SC"
@@ -876,8 +879,7 @@ local taxes "T TYEM TYA TX TCON TB TBSPEN TBSN TBPPEN" // T  TCON TPW
 local ben "BS BSU BSX BSPEN BSFAM TPSOCfc BPSOCfc BP BPB BPPEN BPW TPW"
 local use "CH SH CHE CHH CHR CHX CG CGE CGH CGX"
 local corp "YC TC BPBC BPPC SC"
-local empl "EMPLFT EMPLSTAT WHRUSUT WHRACTT EMPLSTATsilc"
-local vars `inc' `taxes' `ben' `use' `corp' `empl'
+local vars `inc' `taxes' `ben' `use' `corp'
 
 foreach var of local vars {
 

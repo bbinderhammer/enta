@@ -28,9 +28,9 @@ local tol_mio 10       // aggregates and profile totals: 10 mio EUR ...
 local tol_rel 0.0001   // ... and 0.01% of the value (both must be exceeded)
 local tol_eur 1        // profiles: 1 EUR per person
 
-* Indicators that are not money amounts (rates, hours) - no aggregate, skipped
-* in checks 1 and 3
-local notmoney `""EHI","EMPLSTAT","EMPLSTATsilc","EMPLFT","WHRUSUT","WHRACTT""'
+* Indicators that are not money amounts - no aggregate, skipped in checks 1
+* and 3
+local notmoney `""EHI""'
 
 ********************************************************************************
 * 0. Preparation

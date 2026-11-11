@@ -1,13 +1,13 @@
 # Citation file (https://citation-file-format.github.io). GitHub shows the
 # "preferred-citation" below under "Cite this repository": the ENTA data on
 # Zenodo, the same citation as in the Zenodo record and the data explorer.
-# 10.5281/zenodo.22550976 is version 2.0.0; 10.5281/zenodo.20360412 covers
+# 10.5281/zenodo.24141615 is version 2.0.1; 10.5281/zenodo.20360412 covers
 # all versions and resolves to the latest one.
 cff-version: 1.2.0
 message: "If you use ENTA, please cite the data set as given under preferred-citation."
 type: software
 title: "ENTA - European National Transfer Accounts: code"
-version: "2.0.0"
+version: "2.0.1"
 authors:
   - family-names: Hammer
     given-names: Bernhard
@@ -26,12 +26,12 @@ keywords:
 preferred-citation:
   type: dataset
   title: "European National Transfer Accounts"
-  version: "2.0.0"
+  version: "2.0.1"
   year: 2026
   publisher:
     name: Zenodo
-  doi: 10.5281/zenodo.22550976
-  url: "https://doi.org/10.5281/zenodo.22550976"
+  doi: 10.5281/zenodo.24141615
+  url: "https://doi.org/10.5281/zenodo.24141615"
   license: CC-BY-4.0
   authors:
     - family-names: Hammer

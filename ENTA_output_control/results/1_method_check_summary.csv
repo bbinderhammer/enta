@@ -38,8 +38,8 @@ CHECK,FILE,ITEM,TESTED,FAILED
 4 No negative values,esa,"cells (country, year, indicator, sex, age)",2108754,0
 4 No negative values,nta,"cells (country, year, indicator, sex, age)",1710234,0
 5 Ages 0-80 complete,esa,information: cells with a missing value,0,
-5 Ages 0-80 complete,esa,"profiles (country, year, indicator, sex)",67068,0
-5 Ages 0-80 complete,esa,"men, women and total present",22356,0
+5 Ages 0-80 complete,esa,"profiles (country, year, indicator, sex)",60858,0
+5 Ages 0-80 complete,esa,"men, women and total present",20286,0
 5 Ages 0-80 complete,nta,information: cells with a missing value,0,
 5 Ages 0-80 complete,nta,"profiles (country, year, indicator, sex)",57132,0
 5 Ages 0-80 complete,nta,"men, women and total present",19044,0

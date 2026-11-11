@@ -122,16 +122,16 @@ the order in which the files run, and what each file does.
 
 **Software**
 
-- Stata. ENTA V.2.0.0 was produced with Stata 19 SE.
+- Stata. ENTA V.2.0.1 was produced with Stata 19 SE.
 - Stata packages from SSC: `eurostatuse` (Eurostat downloads), `sumdist`
   and `supsmooth` - install with `ssc install <name>`.
 - R for `ENTA_compilation3_parquet.R` (packages arrow and data.table) and
   for the scripts of the manual folder: `Manual_quality_tables.R` (base R),
   `Manual_make_figures.R` (arrow, dplyr, ggplot2, ragg),
-  `Manual_aggregate_tables.R` (arrow). ENTA V.2.0.0 used R 4.6.1.
+  `Manual_aggregate_tables.R` (arrow). ENTA V.2.0.1 used R 4.6.1.
 
 **Microdata** (request from Eurostat, the EUROMOD team and Statistics
-Austria; versions used for ENTA V.2.0.0)
+Austria; versions used for ENTA V.2.0.1)
 
 | Source | Version used |
 | --- | --- |
@@ -158,7 +158,7 @@ Stata session's memory, so it has to be re-run in each new session, and a
 
 | Path | Contents |
 | --- | --- |
-| `ENTA_setup.do` | Path globals, the download switch and the shared adjustment programs - run first; `ENTA_setup_TU.do` is the same file with the paths of the machine that produced V.2.0.0 and is not published |
+| `ENTA_setup.do` | Path globals, the download switch and the shared adjustment programs - run first; `ENTA_setup_TU.do` is the same file with the paths of the machine that produced V.2.0.1 and is not published |
 | `ENTA_input_data/` | Microdata prep (`Micro_*.do`), supplementary aggregate builders (`Suppl_*.do`), ESA2010 sector accounts (`Aggr_ESA2010*.do`), two country-code helpers, and the input files listed above |
 | `ENTA_ageprofiles/` | The five do-files that build the age profiles; they write the per-country results to `ageprofiles/` |
 | `ENTA_aggregates/` | `ENTA_aggregates_compilation.do` (the ESA2010 totals everything reconciles against), `ENTA_units.do` (unit conversion factors); they write `ENTA_aggregates.dta` and `ENTA_units.dta` |
@@ -273,7 +273,7 @@ reads and what it writes. One line on each:
 | `ENTA_income.do` | Profiles of employment income, asset income and equivalised household income |
 | `ENTA_taxes.do` | Profiles of taxes, from EU-SILC incomes and the EUROMOD tax rates |
 | `ENTA_benefits.do` | Profiles of pensions, family, unemployment and other benefits |
-| `ENTA_employment.do` | Employment rates and working hours from the Labour Force Survey |
+| `ENTA_employment.do` | Employment rates and working hours from the Labour Force Survey (not published); the share receiving unemployment benefits, used for the profile of unemployment benefits of Romania, Slovakia and Greece |
 | `ENTA_consumption_intrahousehold_transfers.do` | Profiles of private consumption and of the transfers within households |
 
 Two files in wide format in `ENTA_output_data`, `ENTA_priv_wide.dta` and
@@ -305,8 +305,8 @@ Please cite the data set, not the code (`CITATION.cff` holds the same
 citation in machine-readable form):
 
 Hammer, B., Istenič, T., Verbič, M., Sambt, J., & Prskawetz, A. (2026).
-European National Transfer Accounts (2.0.0) [Data set]. Zenodo.
-https://doi.org/10.5281/zenodo.22550976
+European National Transfer Accounts (2.0.1) [Data set]. Zenodo.
+https://doi.org/10.5281/zenodo.24141615
 
 The DOI 10.5281/zenodo.20360412 covers all versions and resolves to the
 latest one.

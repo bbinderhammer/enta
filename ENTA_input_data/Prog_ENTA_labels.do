@@ -55,12 +55,6 @@ if "`format'"=="esa" {
     replace INDICATOR = "1.2.1 Property income (YP)" if IND=="YP"
     replace INDICATOR = "1.2.2 Operating surplus (YO)" if IND=="YO"
     replace INDICATOR = "1.3 Equivalised household income (EHI)" if IND=="EHI"
-    * Employment (age profiles only)
-    replace INDICATOR = "1.E.1 Employment status (EMPLSTAT)" if IND=="EMPLSTAT"
-    replace INDICATOR = "1.E.2 Employment status, EU-SILC based (EMPLSTATsilc)" if IND=="EMPLSTATsilc"
-    replace INDICATOR = "1.E.3 Usual working hours (WHRUSUT)" if IND=="WHRUSUT"
-    replace INDICATOR = "1.E.4 Actual working hours (WHRACTT)" if IND=="WHRACTT"
-    replace INDICATOR = "1.E.5 Employment, ft-equivalents (EMPLFT)" if IND=="EMPLFT"
 
     * 2 Taxes and social contributions
     replace INDICATOR = "2 Taxes (T)" if IND=="T"

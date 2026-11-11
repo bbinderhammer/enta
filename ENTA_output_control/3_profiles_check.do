@@ -14,7 +14,7 @@
 *      neighbouring ages
 *
 * Which profiles are tested:
-*   - profiles in money (not employment rates and hours)
+*   - profiles in money (not EHI)
 *   - whose total is at least min_size percent of national income
 *   - that have one sign: the amounts at all ages add up to at least one_sign
 *     of the sum of their absolute values. Saving and net transfers, which are
@@ -53,8 +53,8 @@ local nshow      20    // cases shown on the screen
 * profiles (income less consumption, or the sum of the corporate profiles)
 local saving `""S","SH","SC","SF","SG","YDC""'
 
-* Indicators that are not money amounts (rates, hours)
-local notmoney `""EHI","EMPLSTAT","EMPLSTATsilc","EMPLFT","WHRUSUT","WHRACTT""'
+* Indicators that are not money amounts
+local notmoney `""EHI""'
 
 ********************************************************************************
 * 0. Preparation
