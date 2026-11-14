@@ -267,7 +267,7 @@ foreach x in $country1520 {
 ********************************************************************************
 
 global country "AT BE DE BG CY CZ DK EE EL ES FI FR HR HU IE IT LT LU LV NL PL PT RO  SE SI SK" // "
-* global country "SI" //  DE SE LT FR
+* global country "LU" 
 
 foreach x in $country {
 

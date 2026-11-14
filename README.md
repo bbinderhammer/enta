@@ -47,8 +47,15 @@ separately:
 | --- | --- |
 | ENTA data, for download | Zenodo: https://doi.org/10.5281/zenodo.20360412 |
 | Interactive data explorer | https://www.ntaeurope.eu/dataexplorer |
-| Manual - methodology, codebook, limitations, interpretation | [`2026_ENTA_Manual_V_2_0_0/Manual.pdf`](2026_ENTA_Manual_V_2_0_0/Manual.pdf) (ENTA Manual V.2.0.0) |
-| Codebook - the units and every indicator, as a document of its own (Appendices A to C of the manual) | [`2026_ENTA_Manual_V_2_0_0/Codebook.pdf`](2026_ENTA_Manual_V_2_0_0/Codebook.pdf) (ENTA Codebook V.2.0.0) |
+| Manual - methodology, codebook, limitations, interpretation | [`2026_ENTA_Manual_V_2_0_0/Manual.pdf`](2026_ENTA_Manual_V_2_0_0/Manual.pdf) (ENTA Manual V.2.0.1) |
+| Codebook - the units and every indicator, as a document of its own (Appendices A to C of the manual) | [`2026_ENTA_Manual_V_2_0_0/Codebook.pdf`](2026_ENTA_Manual_V_2_0_0/Codebook.pdf) (ENTA Codebook V.2.0.1) |
+| Literature on the source data - breaks in EU-SILC, HBS and the national accounts, micro-macro gaps, combining survey data with national accounts (EG-DNA, DINA) - and what it means for ENTA | `../Literature_new/05_Data_Methods/ENTA_data_literature_summary.md` (outside this repository; the PDFs are in the same folder) |
+
+This is version V.2.0.1. It differs from V.2.0.0 in two respects: the
+employment indicators by age are no longer published, and an error in the
+smoothing of social benefits was corrected. In V.2.0.0 public pensions per
+person were constant over many old ages; the correction changes the old-age
+shape of pensions, and with it of total social benefits.
 
 The [manual](2026_ENTA_Manual_V_2_0_0/Manual.pdf) is the documentation of
 the data: it describes the NTA/ESA methodology, every variable, the

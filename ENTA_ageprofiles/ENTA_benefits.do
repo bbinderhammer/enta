@@ -124,21 +124,27 @@ capture program drop _enta_penfit
 program define _enta_penfit
     args raw sm yr
     tempvar c sel iso
+    tempname cap lo
     quietly {
-        * Find the peak: maximum of the smoothed profile at ages 58-72
+        * Find the peak: maximum of the smoothed profile at ages 58-72.
+        * The peak and the lower anchor are kept as scalars: a local macro
+        * keeps fewer digits than a double, so the comparison below would find
+        * no age and the peak age would be missing, and the fit would run to
+        * age 80 and stay flat.
         gen double `c' = `sm' if YEAR == `yr' & inrange(AGE, 58, 72)
         summarize `c', meanonly
         if r(N) == 0 exit
-        local cap = r(max)
+        scalar `cap' = r(max)
 
         * Peak age (earliest age that attains the maximum)
         summarize AGE if `c' == `cap', meanonly
+        if r(N) == 0 exit
         local p = r(min)
 
         * Lower anchor: smoothed value at age 50
         summarize `sm' if YEAR == `yr' & AGE == 50, meanonly
         if r(N) == 0 exit
-        local lo = r(mean)
+        scalar `lo' = r(mean)
 
         * Skip if the profile is already non-decreasing or the window is tiny
         if `lo' >= `cap' | `p' <= 51 exit
@@ -146,7 +152,8 @@ program define _enta_penfit
         * Run the isotonic fit from age 50 to the peak
         gen byte   `sel' = YEAR == `yr' & inrange(AGE, 50, `p') & `raw' < .
         gen double `iso' = .
-        mata: _enta_isomono("`raw'", "`iso'", "`sel'", `cap', `lo')
+        mata: _enta_isomono("`raw'", "`iso'", "`sel'", ///
+            st_numscalar("`cap'"), st_numscalar("`lo'"))
 
         * Overwrite the smoothed profile between 50 and the peak (exclusive
         * of endpoints, which already equal the anchors)
